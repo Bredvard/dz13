@@ -1,0 +1,25 @@
+@keyframes circle {
+  0% {
+    fill: red;
+    stroke: royalblue;
+  }
+  25% {
+    fill: yellow;
+    stroke: magenta;
+  }
+  50% {
+    fill: blue;
+    stroke: indigo;
+  }
+  75% {
+    fill: green;
+    stroke: tomato;
+  }
+  100% {
+    fill: red;
+    stroke: black;
+  }
+}
+.krug {
+  animation: circle 5s infinite;
+}
